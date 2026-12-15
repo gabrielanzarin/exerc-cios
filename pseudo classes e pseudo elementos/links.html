@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        a{
+            color: crimson;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:visited {
+            color: darkred;
+        }
+        a:hover {
+            color: black;
+            text-decoration: underline;
+        }
+        a:active {
+            color: yellow;
+        }
+        a::after {
+            content: ' [link]';
+            text-decoration: none;
+        }
+        .special::after {
+            content: ' ▲'
+        }
+    </style>
+</head>
+<body>
+    <h1>Personaliando links</h1>
+    <ul>
+        <li class="special"><a href="https://yaycupcake.com/a3/index.php?title=Misumi_Ikaruga" target="_blank">Link 1</a></li>
+        <li><a href="https://app.notion.com/p/n-o-t-i-o-n-d-o-b-i-e-l-d724d8bc894b4198a330a3a8321ab1d2?__dm_a=1">Link 2</a></li>
+        <li><a href="https://br.pinterest.com/sparkgiraffe99/">Link 3</a></li>
+    </ul>
+</body>
+</html>
