@@ -1,0 +1,99 @@
+@charset 'UTF-8';
+
+@font-face {
+    font-family: 'xilosa';
+    src: url('fontes/xilosa_.ttf');
+}
+
+@font-face {
+    font-family: 'elite';
+    src: url('fontes/SpecialElite-Regular.ttf');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+p {
+    font-family: 'elite';
+    font-size: 30px;
+    margin: 30px;
+}
+
+header {
+    background-color: #F7C184;;
+    padding: 20px;
+    border: 2px solid #000;
+}
+
+header > div {
+    border: 2px solid #000;
+    padding: 20px;
+}
+
+header > div > h1 {
+    text-align: center;
+    font-family: 'xilosa';
+    font-size: 80px;
+}
+
+header > div > p {
+    text-align: center;
+    font-family: 'xilosa';
+    font-size: 30px;
+}
+
+header > div > p > a {
+    text-decoration: none;
+    color: #000;
+}
+
+header > div > p > a:hover {
+    color: white;
+}
+
+main > p#cordel1 {
+    text-align: left;
+}
+
+main > section#cordel2 > p {
+    text-align: right;
+}
+
+main > p#cordel3 {
+    text-align: left;
+}
+
+main > section#cordel4 > p {
+    text-align: right;
+}
+
+main > p#cordel5 {
+    text-align: left;
+}
+
+main > p#cordel6 {
+    text-align: right;
+}
+
+footer {
+    background-color: #F7C184;
+    padding: 10px;
+    border: 2px solid #000;
+}
+footer > p {
+    font-family: 'xilosa';
+    font-size: 25px;
+    margin: none;
+    text-align: center;
+}
+
+footer > p > a {
+    text-decoration: none;
+    color: #000;
+}
+
+footer > p > a:hover {
+    color: white;
+}
