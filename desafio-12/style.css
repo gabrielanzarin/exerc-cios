@@ -15,9 +15,14 @@
     padding: 0;
 }
 
+main {
+    min-width: 300px;
+}
+
 p {
+    text-align: left;
     font-family: 'elite';
-    font-size: 30px;
+    font-size: 50px;
     margin: 30px;
 }
 
@@ -35,13 +40,14 @@ header > div {
 header > div > h1 {
     text-align: center;
     font-family: 'xilosa';
-    font-size: 80px;
+    font-size: 100px;
 }
 
 header > div > p {
     text-align: center;
     font-family: 'xilosa';
     font-size: 30px;
+    margin: 10px;
 }
 
 header > div > p > a {
@@ -53,39 +59,45 @@ header > div > p > a:hover {
     color: white;
 }
 
-main > p#cordel1 {
-    text-align: left;
+main > section#cordel2 {
+    background-image: url('imagens/background001.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    padding: 15px;
 }
 
 main > section#cordel2 > p {
-    text-align: right;
+    color: white;
+    text-align: left;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    width: 700px;
 }
 
-main > p#cordel3 {
-    text-align: left;
+main > section#cordel4 {
+    color: white;
+    background-image: url('imagens/background002.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    padding: 15px;
 }
 
 main > section#cordel4 > p {
-    text-align: right;
-}
-
-main > p#cordel5 {
     text-align: left;
-}
-
-main > p#cordel6 {
-    text-align: right;
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 700px;
+    padding: 10px
 }
 
 footer {
     background-color: #F7C184;
-    padding: 10px;
     border: 2px solid #000;
+    margin-top: 200px;
 }
 footer > p {
     font-family: 'xilosa';
     font-size: 25px;
-    margin: none;
+    margin: 15px;
     text-align: center;
 }
 
