@@ -5,9 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tabelas grandes</title>
     <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
         table {
             width: 500px;
             border-collapse: collapse;
+            position: relative;
+        }
+
+        thead > tr > th {
+            position: sticky;
+            top: -1px;
+            background-color: lightpink;
+        }
+
+        table > caption {
+            font-size: 25px;
+            font-weight: bold;
+            background-color: lightgreen;
+            padding: 10px;
         }
 
         td.num {
@@ -22,15 +39,24 @@
         thead, tfoot {
             background-color: lightpink;
         }
+
+        tbody > tr:nth-child(even) {
+            background-color: lightcyan;
+        }
+
+        tbody > tr:nth-child(odd) {
+            background-color: lightgoldenrodyellow;
+        }
     </style>
 </head>
 <body>
     <h1>Uso de tabelas grandes</h1>
     <table>
+        <caption>População das Unidades Federativas</caption>
         <thead>
             <tr>
-                <th>Estado</th>
-                <th>População</th>
+                <th scope="col">Estado</th>
+                <th scope="col" style="width: 50px;">População</th>
             </tr>
         </thead>
         <tbody>
@@ -145,7 +171,7 @@
         </tbody>
         <tfoot>
             <tr>
-                <th> Total de Habitantes</th>
+                <th scope="row"> Total de Habitantes</th>
                 <td class="num"><strong>214 211 951</strong></td>
             </tr>
         </tfoot>
